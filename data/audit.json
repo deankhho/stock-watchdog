@@ -1,7 +1,7 @@
 {
- "state": "ok",
+ "state": "degraded",
  "fetched_at": "2026-11-27",
- "reason": null,
+ "reason": "fetch_error 率 51/92 超過 20%",
  "rows": {
   "1413": {
    "state": "ok",
@@ -228,18 +228,16 @@
    "fetched_at": "2026-11-27"
   },
   "2022": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "洪福讚",
-    "陳政初"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2022",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2035": {
    "state": "ok",
@@ -270,18 +268,16 @@
    "fetched_at": "2026-11-27"
   },
   "2208": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "王駿凱",
-    "吳建志"
-   ],
-   "audit_date": "115/11/09",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2208",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2258": {
    "state": "ok",
@@ -295,7 +291,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2258",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2314": {
    "state": "ok",
@@ -312,32 +308,28 @@
    "fetched_at": "2026-11-27"
   },
   "2321": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "蔣承翰",
-    "劉倩瑜"
-   ],
-   "audit_date": "115/11/03",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2321",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "2349": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "謝勝安",
-    "邱琬茹"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2349",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2380": {
    "state": "ok",
@@ -382,18 +374,16 @@
    "fetched_at": "2026-11-27"
   },
   "2431": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "涂展源",
-    "支秉鈞"
-   ],
-   "audit_date": "115/11/04",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2431",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2438": {
    "state": "ok",
@@ -438,32 +428,28 @@
    "fetched_at": "2026-11-26"
   },
   "2516": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "池世欽",
-    "鄒依芸"
-   ],
-   "audit_date": "115/11/04",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2516",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2601": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "潘俊名",
-    "毛聖崴"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2601",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2712": {
    "state": "ok",
@@ -519,7 +505,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2740",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-11-30"
   },
   "2924": {
    "state": "ok",
@@ -547,7 +533,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3018",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3057": {
    "state": "ok",
@@ -564,18 +550,16 @@
    "fetched_at": "2026-11-27"
   },
   "3058": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "吳佳翰",
-    "趙敏如"
-   ],
-   "audit_date": "115/11/13",
-   "audit_type": "無保留結論/意見(強調事項或其他事項)-其他事項－前期由其他會計師查核（核閱）",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3058",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3064": {
    "state": "ok",
@@ -592,18 +576,16 @@
    "fetched_at": "2026-11-27"
   },
   "3085": {
-   "state": "ok",
-   "firm": "馬施云大華聯合會計師事務所",
-   "auditors": [
-    "吳昆益",
-    "吳獻恩"
-   ],
-   "audit_date": "115/11/09",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3085",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "3086": {
    "state": "ok",
@@ -673,7 +655,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3228",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-11-30"
   },
   "3234": {
    "state": "ok",
@@ -729,7 +711,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3313",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-11-30"
   },
   "3321": {
    "state": "ok",
@@ -858,46 +840,40 @@
    "fetched_at": "2026-11-27"
   },
   "3522": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "張　淑　瑩",
-    "潘　俊　名"
-   ],
-   "audit_date": "115/11/13",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3522",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3523": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "姚世傑",
-    "胡子仁"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3523",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3576": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "梁盛泰",
-    "邱口永平"
-   ],
-   "audit_date": "115/11/06",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3576",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3593": {
    "state": "ok",
@@ -953,7 +929,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3632",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3664": {
    "state": "ok",
@@ -998,18 +974,16 @@
    "fetched_at": "2026-11-24"
   },
   "3686": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "余正富",
-    "黃金連"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3686",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3710": {
    "state": "ok",
@@ -1152,18 +1126,16 @@
    "fetched_at": "2026-11-26"
   },
   "4192": {
-   "state": "ok",
-   "firm": "國富浩華聯合會計師事務所",
-   "auditors": [
-    "林金鳳",
-    "張亞荃"
-   ],
-   "audit_date": "115/11/06",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4192",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4195": {
    "state": "ok",
@@ -1264,18 +1236,16 @@
    "fetched_at": "2026-11-27"
   },
   "4534": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "陳國帥",
-    "鄭清標"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4534",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "4609": {
    "state": "ok",
@@ -1289,7 +1259,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4609",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "4726": {
    "state": "ok",
@@ -1306,18 +1276,16 @@
    "fetched_at": "2026-11-24"
   },
   "4806": {
-   "state": "ok",
-   "firm": "國富浩華聯合會計師事務所",
-   "auditors": [
-    "邱繼盛",
-    "鄭翔宇"
-   ],
-   "audit_date": "115/11/05",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4806",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4934": {
    "state": "ok",
@@ -1331,7 +1299,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4934",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4943": {
    "state": "ok",
@@ -1345,7 +1313,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4943",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4950": {
    "state": "ok",
@@ -1485,7 +1453,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5348",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5355": {
    "state": "ok",
@@ -1544,18 +1512,16 @@
    "fetched_at": "2026-11-27"
   },
   "5516": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "毛聖崴",
-    "高鈺倫"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "5516",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5543": {
    "state": "ok",
@@ -1709,7 +1675,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6152",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-11-30"
   },
   "6160": {
    "state": "ok",
@@ -1754,18 +1720,16 @@
    "fetched_at": "2026-11-20"
   },
   "6225": {
-   "state": "ok",
-   "firm": "德昌聯合會計師事務所",
-   "auditors": [
-    "李定益",
-    "陳秀莉"
-   ],
-   "audit_date": "115/11/13",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6225",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6228": {
    "state": "ok",
@@ -1779,7 +1743,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6228",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6236": {
    "state": "ok",
@@ -1821,7 +1785,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6264",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6276": {
    "state": "ok",
@@ -1866,18 +1830,16 @@
    "fetched_at": "2026-11-27"
   },
   "6461": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "洪偉倫",
-    "陳招美"
-   ],
-   "audit_date": "115/11/06",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6461",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6492": {
    "state": "ok",
@@ -1947,21 +1909,19 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6576",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "6598": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "簡汎亞",
-    "梁嬋女"
-   ],
-   "audit_date": "115/11/06",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6598",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6645": {
    "state": "ok",
@@ -2031,7 +1991,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6872",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6919": {
    "state": "ok",
@@ -2076,18 +2036,16 @@
    "fetched_at": "2026-11-27"
   },
   "7803": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "林冠宏",
-    "周筱姿"
-   ],
-   "audit_date": "115/11/04",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "7803",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "7814": {
    "state": "ok",
@@ -2101,7 +2059,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7814",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "7827": {
    "state": "ok",
@@ -2440,32 +2398,28 @@
    "fetched_at": "2026-11-24"
   },
   "8932": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "陳致源",
-    "莊文源"
-   ],
-   "audit_date": "115/11/13",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "8932",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "8933": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "葉志賢",
-    "林政治"
-   ],
-   "audit_date": "115/11/05",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "8933",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "8935": {
    "state": "ok",
@@ -2675,7 +2629,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1324",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "1337": {
    "state": "ok",
@@ -2762,18 +2716,16 @@
    "fetched_at": "2026-11-27"
   },
   "1455": {
-   "state": "ok",
-   "firm": "國富浩華聯合會計師事務所",
-   "auditors": [
-    "陳桂美",
-    "林志隆"
-   ],
-   "audit_date": "115/11/06",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "1455",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "1459": {
    "state": "ok",
@@ -2843,7 +2795,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1467",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "1470": {
    "state": "ok",
@@ -2958,18 +2910,16 @@
    "fetched_at": "2026-11-27"
   },
   "1714": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "徐明釧",
-    "涂展源"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "1714",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "1732": {
    "state": "ok",
@@ -2997,7 +2947,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1742",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "1776": {
    "state": "ok",
@@ -3042,18 +2992,16 @@
    "fetched_at": "2026-11-27"
   },
   "1805": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "潘俊名",
-    "毛聖崴"
-   ],
-   "audit_date": "115/10/28",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "1805",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "1806": {
    "state": "ok",
@@ -3168,18 +3116,16 @@
    "fetched_at": "2026-11-27"
   },
   "2061": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "吳建志",
-    "王駿凱"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2061",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "2064": {
    "state": "ok",
@@ -3249,7 +3195,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2241",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-11-30"
   },
   "2243": {
    "state": "ok",
@@ -3280,18 +3226,16 @@
    "fetched_at": "2026-11-27"
   },
   "2305": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "吳俊源",
-    "呂倩慧"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2305",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2332": {
    "state": "ok",
@@ -3305,7 +3249,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2332",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2340": {
    "state": "ok",
@@ -3375,7 +3319,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2390",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2401": {
    "state": "ok",
@@ -3459,7 +3403,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2434",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2440": {
    "state": "ok",
@@ -3501,7 +3445,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2466",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2482": {
    "state": "ok",
@@ -3518,18 +3462,16 @@
    "fetched_at": "2026-11-27"
   },
   "2515": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "周仕杰",
-    "黃堯麟"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2515",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2530": {
    "state": "ok",
@@ -3560,18 +3502,16 @@
    "fetched_at": "2026-11-27"
   },
   "2540": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "池世欽",
-    "黃欣婷"
-   ],
-   "audit_date": "115/11/09",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2540",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2547": {
    "state": "ok",
@@ -3599,7 +3539,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2611",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2614": {
    "state": "ok",
@@ -3685,7 +3625,7 @@
   },
   "2845": {
    "state": "fetch_error",
-   "reason": "結構化欄位解析不完整",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
    "firm": null,
    "auditors": [],
    "audit_date": null,
@@ -3693,7 +3633,7 @@
    "quarter": null,
    "tier": null,
    "code": "2845",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2889": {
    "state": "fetch_error",
@@ -3748,18 +3688,16 @@
    "fetched_at": "2026-11-27"
   },
   "2911": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "葉淑娟",
-    "翁雅玲"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2911",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "2926": {
    "state": "ok",
@@ -3776,18 +3714,16 @@
    "fetched_at": "2026-11-27"
   },
   "2939": {
-   "state": "ok",
-   "firm": "正風聯合會計師事務所",
-   "auditors": [
-    "賴家裕",
-    "林啟平"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "2939",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "3002": {
    "state": "ok",
@@ -4011,7 +3947,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3095",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3149": {
    "state": "ok",
@@ -4067,7 +4003,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3205",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-11-30"
   },
   "3229": {
    "state": "ok",
@@ -4224,18 +4160,16 @@
    "fetched_at": "2026-11-27"
   },
   "3354": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "田中玉",
-    "葉芳婷"
-   ],
-   "audit_date": "115/10/29",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3354",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3360": {
    "state": "ok",
@@ -4277,7 +4211,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3489",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "3520": {
    "state": "ok",
@@ -4350,46 +4284,40 @@
    "fetched_at": "2026-11-27"
   },
   "3609": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "張　淑　瑩",
-    "莊　鈞　維"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3609",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "3623": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "王菘澤",
-    "楊蕙慈"
-   ],
-   "audit_date": "115/11/05",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3623",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-11-30"
   },
   "3630": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "劉　振　興",
-    "張　字　信"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3630",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "3631": {
    "state": "ok",
@@ -4462,18 +4390,16 @@
    "fetched_at": "2026-11-27"
   },
   "4127": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "黃　欣　婷",
-    "池　世　欽"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "無保留結論/意見(強調事項或其他事項)-其他事項－前期由其他會計師查核（核閱）",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4127",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "4142": {
    "state": "ok",
@@ -4532,18 +4458,16 @@
    "fetched_at": "2026-11-26"
   },
   "4171": {
-   "state": "ok",
-   "firm": "安 侯 建 業 聯 合 會 計 師 事 務 所",
-   "auditors": [
-    "江家齊",
-    "吳佳翰"
-   ],
-   "audit_date": "115/11/05",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4171",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4174": {
    "state": "ok",
@@ -4630,18 +4554,16 @@
    "fetched_at": "2026-11-27"
   },
   "4426": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "劉振興",
-    "陳政學"
-   ],
-   "audit_date": "115/11/09",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4426",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4513": {
    "state": "ok",
@@ -4655,21 +4577,19 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4513",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4530": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "張淑瑩",
-    "潘俊名"
-   ],
-   "audit_date": "115/11/13",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4530",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "4538": {
    "state": "ok",
@@ -4798,18 +4718,16 @@
    "fetched_at": "2026-11-27"
   },
   "4924": {
-   "state": "ok",
-   "firm": "德昌聯合會計師事務所",
-   "auditors": [
-    "陳裕勳",
-    "陳秀莉"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "4924",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-11-30"
   },
   "4960": {
    "state": "ok",
@@ -4879,7 +4797,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5014",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5202": {
    "state": "ok",
@@ -4893,7 +4811,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5202",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5210": {
    "state": "ok",
@@ -4949,7 +4867,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5251",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5272": {
    "state": "ok",
@@ -4980,18 +4898,16 @@
    "fetched_at": "2026-11-27"
   },
   "5278": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "胡智華",
-    "徐潔如"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "5278",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5310": {
    "state": "ok",
@@ -5008,32 +4924,28 @@
    "fetched_at": "2026-11-26"
   },
   "5321": {
-   "state": "ok",
-   "firm": "國富浩華聯合會計師事務所",
-   "auditors": [
-    "蕭又文",
-    "卓慶全"
-   ],
-   "audit_date": "115/11/12",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "ReadTimeout: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Read timed out. (read timeout=20)",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "5321",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5328": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "李芳文",
-    "洪國森"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "5328",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "5340": {
    "state": "ok",
@@ -5243,7 +5155,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6101",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-11-30"
   },
   "6103": {
    "state": "ok",
@@ -5344,18 +5256,16 @@
    "fetched_at": "2026-11-27"
   },
   "6134": {
-   "state": "ok",
-   "firm": "資誠聯合會計師事務所",
-   "auditors": [
-    "林柏全",
-    "王菘澤"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6134",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6148": {
    "state": "ok",
@@ -5383,7 +5293,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6153",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6164": {
    "state": "ok",
@@ -5397,7 +5307,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6164",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6167": {
    "state": "ok",
@@ -5442,18 +5352,16 @@
    "fetched_at": "2026-11-27"
   },
   "6222": {
-   "state": "ok",
-   "firm": "安 侯 建 業 聯 合 會 計 師 事 務 所",
-   "auditors": [
-    "黃欣婷",
-    "池世欽"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "無保留結論/意見(強調事項或其他事項)-其他",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6222",
-   "fetched_at": "2026-11-20"
+   "fetched_at": "2026-11-30"
   },
   "6226": {
    "state": "ok",
@@ -5523,7 +5431,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6283",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "6418": {
    "state": "ok",
@@ -5568,18 +5476,16 @@
    "fetched_at": "2026-11-26"
   },
   "6496": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "黃　柏　淑",
-    "黃　采　絹"
-   ],
-   "audit_date": "115/11/02",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6496",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6499": {
    "state": "ok",
@@ -5719,7 +5625,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6661",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6674": {
    "state": "ok",
@@ -5817,7 +5723,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6885",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "6901": {
    "state": "ok",
@@ -5834,18 +5740,16 @@
    "fetched_at": "2026-11-27"
   },
   "6910": {
-   "state": "ok",
-   "firm": "勤業眾信聯合會計師事務所",
-   "auditors": [
-    "黃堯麟",
-    "莊文源"
-   ],
-   "audit_date": "115/10/28",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "6910",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-11-30"
   },
   "6934": {
    "state": "ok",
@@ -5901,7 +5805,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7777",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "8034": {
    "state": "ok",
@@ -6044,18 +5948,16 @@
    "fetched_at": "2026-11-27"
   },
   "8440": {
-   "state": "ok",
-   "firm": "安侯建業聯合會計師事務所",
-   "auditors": [
-    "陳　富　仁",
-    "李　逢　暉"
-   ],
-   "audit_date": "115/11/11",
-   "audit_type": "無保留結論/意見-",
-   "quarter": "26Q3",
-   "tier": "clean",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "8440",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "8472": {
    "state": "ok",
@@ -6097,7 +5999,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8906",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "8908": {
    "state": "ok",
@@ -6193,7 +6095,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9907",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "9949": {
    "state": "ok",
@@ -6210,18 +6112,16 @@
    "fetched_at": "2026-11-27"
   },
   "9955": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "林政緯",
-    "羅筱靖"
-   ],
-   "audit_date": "115/11/10",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "9955",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-11-30"
   },
   "9962": {
    "state": "ok",
