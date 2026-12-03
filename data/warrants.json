@@ -1,6 +1,6 @@
 {
  "state": "ok",
- "fetched_at": "2026-12-02",
+ "fetched_at": "2026-12-03",
  "reason": null,
  "put_codes": [
   "0050",
@@ -680,11 +680,6 @@
  "count_call": 475,
  "count_history": [
   {
-   "date": "2026-10-02",
-   "count_put": 212,
-   "count_call": 465
-  },
-  {
    "date": "2026-10-05",
    "count_put": 212,
    "count_call": 477
@@ -826,6 +821,11 @@
   },
   {
    "date": "2026-12-02",
+   "count_put": 195,
+   "count_call": 475
+  },
+  {
+   "date": "2026-12-03",
    "count_put": 195,
    "count_call": 475
   }
