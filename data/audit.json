@@ -1,6 +1,6 @@
 {
  "state": "ok",
- "fetched_at": "2026-12-03",
+ "fetched_at": "2026-12-04",
  "reason": null,
  "rows": {
   "1413": {
@@ -15,7 +15,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1413",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1435": {
    "state": "ok",
@@ -29,7 +29,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1435",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1441": {
    "state": "ok",
@@ -43,7 +43,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1441",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1447": {
    "state": "ok",
@@ -57,7 +57,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1447",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1460": {
    "state": "ok",
@@ -71,7 +71,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1460",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1468": {
    "state": "ok",
@@ -85,7 +85,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1468",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1471": {
    "state": "ok",
@@ -99,7 +99,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1471",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1506": {
    "state": "ok",
@@ -113,7 +113,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1506",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1512": {
    "state": "ok",
@@ -127,7 +127,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1512",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1516": {
    "state": "ok",
@@ -141,7 +141,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1516",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1538": {
    "state": "ok",
@@ -155,7 +155,7 @@
    "quarter": "26Q3",
    "tier": "danger",
    "code": "1538",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1721": {
    "state": "ok",
@@ -169,7 +169,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1721",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1781": {
    "state": "ok",
@@ -183,7 +183,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1781",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1799": {
    "state": "ok",
@@ -197,7 +197,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1799",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2007": {
    "state": "ok",
@@ -211,7 +211,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2007",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2014": {
    "state": "ok",
@@ -225,7 +225,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2014",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2022": {
    "state": "ok",
@@ -239,7 +239,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2022",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2035": {
    "state": "ok",
@@ -270,16 +270,18 @@
    "fetched_at": "2026-12-03"
   },
   "2208": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "資誠聯合會計師事務所",
+   "auditors": [
+    "王駿凱",
+    "吳建志"
+   ],
+   "audit_date": "115/11/09",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "2208",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "2258": {
    "state": "ok",
@@ -307,7 +309,7 @@
    "quarter": "26Q3",
    "tier": "danger",
    "code": "2314",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2321": {
    "state": "ok",
@@ -321,7 +323,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2321",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2349": {
    "state": "ok",
@@ -349,7 +351,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2380",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2424": {
    "state": "ok",
@@ -377,7 +379,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2429",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2431": {
    "state": "ok",
@@ -391,7 +393,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2431",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2438": {
    "state": "ok",
@@ -405,7 +407,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2438",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2444": {
    "state": "ok",
@@ -419,7 +421,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2444",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2460": {
    "state": "ok",
@@ -433,7 +435,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2460",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-04"
   },
   "2516": {
    "state": "ok",
@@ -461,7 +463,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2601",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2712": {
    "state": "ok",
@@ -475,7 +477,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2712",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2724": {
    "state": "ok",
@@ -489,7 +491,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2724",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2726": {
    "state": "ok",
@@ -503,7 +505,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2726",
-   "fetched_at": "2026-11-20"
+   "fetched_at": "2026-12-04"
   },
   "2740": {
    "state": "ok",
@@ -531,7 +533,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2924",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3018": {
    "state": "ok",
@@ -545,7 +547,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3018",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3057": {
    "state": "ok",
@@ -559,7 +561,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3057",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3058": {
    "state": "ok",
@@ -573,7 +575,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3058",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "3064": {
    "state": "fetch_error",
@@ -588,16 +590,18 @@
    "fetched_at": "2026-12-02"
   },
   "3085": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "馬施云大華聯合會計師事務所",
+   "auditors": [
+    "吳昆益",
+    "吳獻恩"
+   ],
+   "audit_date": "115/11/09",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "3085",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "3086": {
    "state": "ok",
@@ -611,7 +615,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3086",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3115": {
    "state": "ok",
@@ -625,7 +629,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3115",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3122": {
    "state": "ok",
@@ -653,7 +657,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3191",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3228": {
    "state": "ok",
@@ -667,7 +671,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3228",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3234": {
    "state": "fetch_error",
@@ -693,7 +697,7 @@
    "quarter": "26Q3",
    "tier": "danger",
    "code": "3259",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3288": {
    "state": "ok",
@@ -707,19 +711,21 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3288",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-04"
   },
   "3313": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "安侯建業聯合會計師事務所",
+   "auditors": [
+    "高　鈺　倫",
+    "陳　永　祥"
+   ],
+   "audit_date": "115/11/11",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "3313",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "3321": {
    "state": "ok",
@@ -747,7 +753,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3325",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3349": {
    "state": "ok",
@@ -761,7 +767,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3349",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3372": {
    "state": "ok",
@@ -775,7 +781,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3372",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3419": {
    "state": "ok",
@@ -803,7 +809,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3432",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3494": {
    "state": "ok",
@@ -817,7 +823,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3494",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3499": {
    "state": "ok",
@@ -859,7 +865,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3522",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3523": {
    "state": "ok",
@@ -873,19 +879,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3523",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3576": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "勤業眾信聯合會計師事務所",
+   "auditors": [
+    "梁盛泰",
+    "邱口永平"
+   ],
+   "audit_date": "115/11/06",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "3576",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "3593": {
    "state": "ok",
@@ -899,7 +907,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3593",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3625": {
    "state": "ok",
@@ -913,7 +921,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3625",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3629": {
    "state": "ok",
@@ -927,7 +935,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3629",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "3632": {
    "state": "ok",
@@ -941,7 +949,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3632",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3664": {
    "state": "ok",
@@ -955,7 +963,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3664",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3672": {
    "state": "ok",
@@ -969,7 +977,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3672",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3685": {
    "state": "ok",
@@ -986,16 +994,18 @@
    "fetched_at": "2026-12-03"
   },
   "3686": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "資誠聯合會計師事務所",
+   "auditors": [
+    "余正富",
+    "黃金連"
+   ],
+   "audit_date": "115/11/10",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "3686",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "3710": {
    "state": "ok",
@@ -1051,7 +1061,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4131",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4139": {
    "state": "ok",
@@ -1079,7 +1089,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4154",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4157": {
    "state": "ok",
@@ -1107,7 +1117,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4168",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "4178": {
    "state": "ok",
@@ -1121,7 +1131,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4178",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "4188": {
    "state": "ok",
@@ -1135,19 +1145,21 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4188",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4192": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "國富浩華聯合會計師事務所",
+   "auditors": [
+    "林金鳳",
+    "張亞荃"
+   ],
+   "audit_date": "115/11/06",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "4192",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "4195": {
    "state": "ok",
@@ -1161,7 +1173,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4195",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4198": {
    "state": "ok",
@@ -1175,7 +1187,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4198",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "4304": {
    "state": "ok",
@@ -1189,7 +1201,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4304",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4402": {
    "state": "ok",
@@ -1203,7 +1215,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4402",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4419": {
    "state": "ok",
@@ -1217,7 +1229,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4419",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4502": {
    "state": "ok",
@@ -1245,7 +1257,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4529",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "4534": {
    "state": "ok",
@@ -1259,7 +1271,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4534",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4609": {
    "state": "ok",
@@ -1273,7 +1285,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4609",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4726": {
    "state": "ok",
@@ -1287,7 +1299,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4726",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4806": {
    "state": "ok",
@@ -1301,7 +1313,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4806",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4934": {
    "state": "ok",
@@ -1329,7 +1341,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4943",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "4950": {
    "state": "ok",
@@ -1357,7 +1369,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5205",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5227": {
    "state": "ok",
@@ -1385,7 +1397,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5301",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5302": {
    "state": "ok",
@@ -1413,7 +1425,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5314",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5324": {
    "state": "ok",
@@ -1427,7 +1439,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5324",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5344": {
    "state": "ok",
@@ -1455,7 +1467,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5345",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5348": {
    "state": "ok",
@@ -1469,7 +1481,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5348",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5355": {
    "state": "ok",
@@ -1497,7 +1509,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5468",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "5475": {
    "state": "ok",
@@ -1553,7 +1565,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5543",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5701": {
    "state": "ok",
@@ -1581,7 +1593,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5703",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "5905": {
    "state": "ok",
@@ -1595,7 +1607,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5905",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6109": {
    "state": "ok",
@@ -1609,7 +1621,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6109",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6129": {
    "state": "ok",
@@ -1637,7 +1649,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6140",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6141": {
    "state": "ok",
@@ -1651,7 +1663,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6141",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-04"
   },
   "6142": {
    "state": "ok",
@@ -1665,7 +1677,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6142",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6144": {
    "state": "ok",
@@ -1679,7 +1691,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6144",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6152": {
    "state": "ok",
@@ -1707,7 +1719,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6160",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6169": {
    "state": "ok",
@@ -1721,7 +1733,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6169",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6210": {
    "state": "ok",
@@ -1749,7 +1761,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6225",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6228": {
    "state": "ok",
@@ -1763,7 +1775,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6228",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6236": {
    "state": "ok",
@@ -1777,7 +1789,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6236",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6241": {
    "state": "ok",
@@ -1805,7 +1817,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6264",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6276": {
    "state": "fetch_error",
@@ -1831,7 +1843,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6431",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6443": {
    "state": "ok",
@@ -1859,7 +1871,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6461",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6492": {
    "state": "ok",
@@ -1873,7 +1885,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6492",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6535": {
    "state": "ok",
@@ -1887,7 +1899,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6535",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-04"
   },
   "6550": {
    "state": "ok",
@@ -1915,7 +1927,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6573",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-12-04"
   },
   "6576": {
    "state": "ok",
@@ -1943,7 +1955,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6598",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6645": {
    "state": "ok",
@@ -1957,7 +1969,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6645",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6657": {
    "state": "ok",
@@ -1971,7 +1983,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6657",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6733": {
    "state": "ok",
@@ -1999,7 +2011,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6838",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6872": {
    "state": "ok",
@@ -2013,7 +2025,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6872",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "6919": {
    "state": "ok",
@@ -2027,7 +2039,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6919",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6921": {
    "state": "ok",
@@ -2069,7 +2081,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7803",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "7814": {
    "state": "ok",
@@ -2083,7 +2095,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7814",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "7827": {
    "state": "ok",
@@ -2097,7 +2109,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7827",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "7835": {
    "state": "ok",
@@ -2111,7 +2123,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "7835",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8024": {
    "state": "ok",
@@ -2125,7 +2137,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8024",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-04"
   },
   "8038": {
    "state": "ok",
@@ -2153,7 +2165,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8047",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8059": {
    "state": "ok",
@@ -2209,7 +2221,7 @@
    "quarter": "26Q3",
    "tier": "unknown_type",
    "code": "8084",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8085": {
    "state": "ok",
@@ -2237,7 +2249,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8092",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8093": {
    "state": "ok",
@@ -2251,7 +2263,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8093",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8101": {
    "state": "ok",
@@ -2279,7 +2291,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8121",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8176": {
    "state": "ok",
@@ -2293,7 +2305,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8176",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8201": {
    "state": "ok",
@@ -2307,7 +2319,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8201",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "8277": {
    "state": "ok",
@@ -2321,7 +2333,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8277",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "8291": {
    "state": "ok",
@@ -2363,7 +2375,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8422",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "8443": {
    "state": "ok",
@@ -2377,7 +2389,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8443",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8444": {
    "state": "ok",
@@ -2391,7 +2403,7 @@
    "quarter": "26Q3",
    "tier": "danger",
    "code": "8444",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "8450": {
    "state": "ok",
@@ -2405,7 +2417,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8450",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8477": {
    "state": "ok",
@@ -2419,7 +2431,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8477",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8932": {
    "state": "ok",
@@ -2433,19 +2445,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8932",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8933": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "勤業眾信聯合會計師事務所",
+   "auditors": [
+    "葉志賢",
+    "林政治"
+   ],
+   "audit_date": "115/11/05",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "8933",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "8935": {
    "state": "ok",
@@ -2459,7 +2473,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8935",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8937": {
    "state": "ok",
@@ -2473,7 +2487,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8937",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9912": {
    "state": "ok",
@@ -2487,7 +2501,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9912",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9919": {
    "state": "ok",
@@ -2501,7 +2515,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9919",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9929": {
    "state": "ok",
@@ -2515,7 +2529,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "9929",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-04"
   },
   "9950": {
    "state": "ok",
@@ -2529,7 +2543,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "9950",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1108": {
    "state": "ok",
@@ -2543,7 +2557,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1108",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1213": {
    "state": "ok",
@@ -2557,7 +2571,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1213",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1219": {
    "state": "ok",
@@ -2571,7 +2585,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1219",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1220": {
    "state": "ok",
@@ -2585,7 +2599,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1220",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1305": {
    "state": "ok",
@@ -2599,7 +2613,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1305",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1309": {
    "state": "ok",
@@ -2613,19 +2627,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1309",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1310": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "安侯建業聯合會計師事務所",
+   "auditors": [
+    "尹元聖",
+    "王勇勝"
+   ],
+   "audit_date": "115/11/11",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "1310",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "1316": {
    "state": "ok",
@@ -2639,7 +2655,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1316",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1324": {
    "state": "ok",
@@ -2653,7 +2669,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1324",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "1337": {
    "state": "ok",
@@ -2681,7 +2697,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1417",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-04"
   },
   "1432": {
    "state": "ok",
@@ -2723,7 +2739,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1453",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1454": {
    "state": "ok",
@@ -2737,7 +2753,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1454",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1455": {
    "state": "ok",
@@ -2751,7 +2767,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1455",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1459": {
    "state": "ok",
@@ -2779,7 +2795,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1463",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1464": {
    "state": "ok",
@@ -2807,7 +2823,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1466",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1467": {
    "state": "ok",
@@ -2821,7 +2837,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1467",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "1470": {
    "state": "ok",
@@ -2849,7 +2865,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1528",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1529": {
    "state": "ok",
@@ -2863,7 +2879,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1529",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1591": {
    "state": "ok",
@@ -2877,7 +2893,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1591",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1611": {
    "state": "ok",
@@ -2905,7 +2921,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1616",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1617": {
    "state": "ok",
@@ -2919,7 +2935,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1617",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-04"
   },
   "1710": {
    "state": "ok",
@@ -2933,19 +2949,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1710",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1714": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "資誠聯合會計師事務所",
+   "auditors": [
+    "徐明釧",
+    "涂展源"
+   ],
+   "audit_date": "115/11/11",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "1714",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "1732": {
    "state": "ok",
@@ -2959,7 +2977,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1732",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1742": {
    "state": "ok",
@@ -2973,7 +2991,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1742",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1776": {
    "state": "ok",
@@ -3001,7 +3019,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1780",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1789": {
    "state": "ok",
@@ -3015,7 +3033,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1789",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1805": {
    "state": "ok",
@@ -3029,7 +3047,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1805",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "1806": {
    "state": "ok",
@@ -3043,7 +3061,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1806",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "1813": {
    "state": "ok",
@@ -3057,7 +3075,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1813",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2012": {
    "state": "ok",
@@ -3071,7 +3089,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2012",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2024": {
    "state": "ok",
@@ -3088,16 +3106,18 @@
    "fetched_at": "2026-11-27"
   },
   "2025": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "勤業眾信聯合會計師事務所",
+   "auditors": [
+    "廖鴻儒",
+    "李季珍"
+   ],
+   "audit_date": "115/11/11",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "2025",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "2028": {
    "state": "ok",
@@ -3111,7 +3131,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2028",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2032": {
    "state": "ok",
@@ -3125,7 +3145,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2032",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2033": {
    "state": "ok",
@@ -3139,7 +3159,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2033",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2061": {
    "state": "ok",
@@ -3167,7 +3187,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2064",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2073": {
    "state": "ok",
@@ -3181,7 +3201,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2073",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2109": {
    "state": "ok",
@@ -3195,7 +3215,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2109",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2237": {
    "state": "ok",
@@ -3209,7 +3229,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2237",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2241": {
    "state": "fetch_error",
@@ -3235,7 +3255,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2243",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2302": {
    "state": "ok",
@@ -3249,7 +3269,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2302",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2305": {
    "state": "ok",
@@ -3263,7 +3283,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2305",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2332": {
    "state": "ok",
@@ -3277,7 +3297,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2332",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "2340": {
    "state": "ok",
@@ -3291,7 +3311,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2340",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2342": {
    "state": "ok",
@@ -3305,7 +3325,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2342",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2365": {
    "state": "ok",
@@ -3319,7 +3339,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2365",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2369": {
    "state": "ok",
@@ -3333,7 +3353,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2369",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-04"
   },
   "2390": {
    "state": "ok",
@@ -3347,7 +3367,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2390",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2401": {
    "state": "ok",
@@ -3361,7 +3381,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2401",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2405": {
    "state": "ok",
@@ -3389,7 +3409,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2406",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2419": {
    "state": "ok",
@@ -3403,7 +3423,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2419",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2426": {
    "state": "ok",
@@ -3459,7 +3479,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2465",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2466": {
    "state": "ok",
@@ -3473,7 +3493,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2466",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "2482": {
    "state": "ok",
@@ -3501,7 +3521,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2515",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2530": {
    "state": "ok",
@@ -3529,19 +3549,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2538",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2540": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "安侯建業聯合會計師事務所",
+   "auditors": [
+    "池世欽",
+    "黃欣婷"
+   ],
+   "audit_date": "115/11/09",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "2540",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "2547": {
    "state": "ok",
@@ -3555,7 +3577,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2547",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2611": {
    "state": "ok",
@@ -3569,7 +3591,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2611",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2614": {
    "state": "ok",
@@ -3583,7 +3605,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2614",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2633": {
    "state": "ok",
@@ -3597,7 +3619,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2633",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2646": {
    "state": "fetch_error",
@@ -3623,7 +3645,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2719",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2734": {
    "state": "ok",
@@ -3637,11 +3659,11 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2734",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2836": {
    "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "reason": "結構化欄位解析不完整",
    "firm": null,
    "auditors": [],
    "audit_date": null,
@@ -3649,11 +3671,11 @@
    "quarter": null,
    "tier": null,
    "code": "2836",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "2845": {
    "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
+   "reason": "結構化欄位解析不完整",
    "firm": null,
    "auditors": [],
    "audit_date": null,
@@ -3661,7 +3683,7 @@
    "quarter": null,
    "tier": null,
    "code": "2845",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "2889": {
    "state": "fetch_error",
@@ -3673,7 +3695,7 @@
    "quarter": null,
    "tier": null,
    "code": "2889",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "2897": {
    "state": "fetch_error",
@@ -3702,28 +3724,32 @@
    "fetched_at": "2026-11-27"
   },
   "2908": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "勤業眾信聯合會計師事務所",
+   "auditors": [
+    "張至誼",
+    "洪國田"
+   ],
+   "audit_date": "115/11/12",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "2908",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "2911": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "勤業眾信聯合會計師事務所",
+   "auditors": [
+    "葉淑娟",
+    "翁雅玲"
+   ],
+   "audit_date": "115/11/12",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "2911",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "2926": {
    "state": "ok",
@@ -3737,7 +3763,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2926",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "2939": {
    "state": "ok",
@@ -3765,7 +3791,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3002",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3011": {
    "state": "ok",
@@ -3793,7 +3819,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3024",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3025": {
    "state": "ok",
@@ -3807,7 +3833,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3025",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3041": {
    "state": "ok",
@@ -3821,7 +3847,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3041",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3047": {
    "state": "ok",
@@ -3835,7 +3861,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3047",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3049": {
    "state": "ok",
@@ -3849,7 +3875,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3049",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3055": {
    "state": "ok",
@@ -3863,7 +3889,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3055",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3062": {
    "state": "ok",
@@ -3877,7 +3903,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3062",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3067": {
    "state": "ok",
@@ -3891,7 +3917,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3067",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3071": {
    "state": "ok",
@@ -3905,7 +3931,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3071",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3083": {
    "state": "ok",
@@ -3919,7 +3945,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3083",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3092": {
    "state": "ok",
@@ -3961,7 +3987,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3094",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3095": {
    "state": "ok",
@@ -3975,7 +4001,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3095",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3149": {
    "state": "ok",
@@ -3989,7 +4015,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3149",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3150": {
    "state": "ok",
@@ -4003,7 +4029,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3150",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3176": {
    "state": "ok",
@@ -4031,7 +4057,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3205",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3229": {
    "state": "ok",
@@ -4045,7 +4071,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3229",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3230": {
    "state": "ok",
@@ -4059,7 +4085,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3230",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3232": {
    "state": "ok",
@@ -4073,7 +4099,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3232",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-12-04"
   },
   "3268": {
    "state": "ok",
@@ -4087,7 +4113,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3268",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3272": {
    "state": "ok",
@@ -4101,7 +4127,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3272",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3276": {
    "state": "ok",
@@ -4115,7 +4141,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3276",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3284": {
    "state": "ok",
@@ -4157,7 +4183,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3296",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3322": {
    "state": "ok",
@@ -4171,7 +4197,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3322",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3339": {
    "state": "ok",
@@ -4185,19 +4211,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3339",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3354": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "資誠聯合會計師事務所",
+   "auditors": [
+    "田中玉",
+    "葉芳婷"
+   ],
+   "audit_date": "115/10/29",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "3354",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "3360": {
    "state": "ok",
@@ -4211,7 +4239,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3360",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3434": {
    "state": "ok",
@@ -4253,7 +4281,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3520",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3521": {
    "state": "ok",
@@ -4267,7 +4295,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3521",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3535": {
    "state": "ok",
@@ -4281,7 +4309,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3535",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3541": {
    "state": "ok",
@@ -4347,7 +4375,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3630",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "3631": {
    "state": "ok",
@@ -4375,7 +4403,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3646",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "3666": {
    "state": "ok",
@@ -4389,7 +4417,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3666",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4102": {
    "state": "ok",
@@ -4403,19 +4431,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4102",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4109": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "資誠聯合會計師事務所",
+   "auditors": [
+    "林秀珊",
+    "吳建志"
+   ],
+   "audit_date": "115/11/10",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "4109",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "4127": {
    "state": "ok",
@@ -4429,7 +4459,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4127",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4142": {
    "state": "ok",
@@ -4457,7 +4487,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4147",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4166": {
    "state": "ok",
@@ -4471,7 +4501,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4166",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4167": {
    "state": "ok",
@@ -4485,7 +4515,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4167",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4171": {
    "state": "ok",
@@ -4513,7 +4543,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4174",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4183": {
    "state": "ok",
@@ -4555,7 +4585,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4406",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "4413": {
    "state": "ok",
@@ -4569,7 +4599,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4413",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-04"
   },
   "4414": {
    "state": "ok",
@@ -4623,7 +4653,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4530",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4538": {
    "state": "ok",
@@ -4637,7 +4667,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4538",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4562": {
    "state": "ok",
@@ -4651,7 +4681,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4562",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-04"
   },
   "4714": {
    "state": "ok",
@@ -4665,7 +4695,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4714",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4716": {
    "state": "ok",
@@ -4679,7 +4709,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4716",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4720": {
    "state": "ok",
@@ -4693,7 +4723,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4720",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4729": {
    "state": "ok",
@@ -4707,7 +4737,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4729",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-04"
   },
   "4903": {
    "state": "ok",
@@ -4721,7 +4751,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4903",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4911": {
    "state": "ok",
@@ -4735,7 +4765,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4911",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4923": {
    "state": "ok",
@@ -4763,7 +4793,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4924",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4960": {
    "state": "ok",
@@ -4791,7 +4821,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4976",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "4989": {
    "state": "ok",
@@ -4805,19 +4835,21 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4989",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "4994": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "資誠聯合會計師事務所",
+   "auditors": [
+    "余正富",
+    "黃金連"
+   ],
+   "audit_date": "115/11/06",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "4994",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "5014": {
    "state": "ok",
@@ -4845,7 +4877,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5202",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5210": {
    "state": "ok",
@@ -4859,7 +4891,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5210",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "5211": {
    "state": "ok",
@@ -4873,7 +4905,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5211",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5245": {
    "state": "ok",
@@ -4887,7 +4919,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5245",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5251": {
    "state": "ok",
@@ -4929,7 +4961,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5276",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5278": {
    "state": "ok",
@@ -4943,7 +4975,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5278",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5310": {
    "state": "ok",
@@ -4957,7 +4989,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5310",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5321": {
    "state": "ok",
@@ -5013,7 +5045,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5364",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5381": {
    "state": "ok",
@@ -5027,7 +5059,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5381",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "5398": {
    "state": "ok",
@@ -5041,7 +5073,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5398",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5450": {
    "state": "ok",
@@ -5055,7 +5087,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5450",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5452": {
    "state": "ok",
@@ -5069,7 +5101,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5452",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "5460": {
    "state": "ok",
@@ -5083,7 +5115,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5460",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5488": {
    "state": "ok",
@@ -5097,7 +5129,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5488",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5490": {
    "state": "ok",
@@ -5111,7 +5143,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5490",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "5498": {
    "state": "ok",
@@ -5125,7 +5157,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5498",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5521": {
    "state": "ok",
@@ -5139,7 +5171,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5521",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5531": {
    "state": "ok",
@@ -5153,7 +5185,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5531",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5902": {
    "state": "ok",
@@ -5167,7 +5199,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5902",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6015": {
    "state": "ok",
@@ -5195,7 +5227,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6101",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6103": {
    "state": "ok",
@@ -5209,7 +5241,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6103",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6113": {
    "state": "ok",
@@ -5223,7 +5255,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6113",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6116": {
    "state": "ok",
@@ -5237,7 +5269,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6116",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6118": {
    "state": "ok",
@@ -5251,7 +5283,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6118",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-04"
   },
   "6127": {
    "state": "ok",
@@ -5279,7 +5311,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6130",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6133": {
    "state": "ok",
@@ -5293,7 +5325,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6133",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6134": {
    "state": "ok",
@@ -5307,7 +5339,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6134",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6148": {
    "state": "ok",
@@ -5321,7 +5353,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6148",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6153": {
    "state": "ok",
@@ -5349,7 +5381,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6164",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6167": {
    "state": "ok",
@@ -5363,7 +5395,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6167",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "6174": {
    "state": "ok",
@@ -5377,7 +5409,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6174",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6185": {
    "state": "ok",
@@ -5391,7 +5423,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6185",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6222": {
    "state": "ok",
@@ -5405,7 +5437,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6222",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6226": {
    "state": "ok",
@@ -5433,7 +5465,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6244",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6246": {
    "state": "ok",
@@ -5447,7 +5479,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6246",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6259": {
    "state": "ok",
@@ -5503,7 +5535,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6465",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6482": {
    "state": "ok",
@@ -5517,7 +5549,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6482",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-04"
   },
   "6496": {
    "state": "ok",
@@ -5531,7 +5563,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6496",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6499": {
    "state": "ok",
@@ -5545,7 +5577,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6499",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6512": {
    "state": "ok",
@@ -5573,7 +5605,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6530",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6547": {
    "state": "ok",
@@ -5587,7 +5619,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6547",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6548": {
    "state": "ok",
@@ -5601,7 +5633,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6548",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6558": {
    "state": "ok",
@@ -5615,7 +5647,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6558",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6578": {
    "state": "ok",
@@ -5629,7 +5661,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6578",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6606": {
    "state": "ok",
@@ -5643,19 +5675,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6606",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6616": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "安侯建業聯合會計師事務所",
+   "auditors": [
+    "趙敏如",
+    "張純怡"
+   ],
+   "audit_date": "115/11/11",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "6616",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "6661": {
    "state": "ok",
@@ -5669,7 +5703,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6661",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "6674": {
    "state": "ok",
@@ -5683,7 +5717,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6674",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6698": {
    "state": "ok",
@@ -5711,7 +5745,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6708",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6767": {
    "state": "ok",
@@ -5739,7 +5773,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6794",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-04"
   },
   "6875": {
    "state": "ok",
@@ -5781,7 +5815,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6901",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "6910": {
    "state": "ok",
@@ -5795,7 +5829,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6910",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6934": {
    "state": "ok",
@@ -5809,7 +5843,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6934",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "6969": {
    "state": "ok",
@@ -5823,7 +5857,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6969",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "7723": {
    "state": "ok",
@@ -5837,7 +5871,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "7723",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "7777": {
    "state": "ok",
@@ -5851,7 +5885,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7777",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8034": {
    "state": "ok",
@@ -5879,7 +5913,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8066",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8068": {
    "state": "ok",
@@ -5893,7 +5927,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8068",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "8071": {
    "state": "ok",
@@ -5907,7 +5941,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8071",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8076": {
    "state": "ok",
@@ -5963,7 +5997,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8222",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8421": {
    "state": "ok",
@@ -5991,19 +6025,21 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8431",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8440": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "安侯建業聯合會計師事務所",
+   "auditors": [
+    "陳　富　仁",
+    "李　逢　暉"
+   ],
+   "audit_date": "115/11/11",
+   "audit_type": "無保留結論/意見-",
+   "quarter": "26Q3",
+   "tier": "clean",
    "code": "8440",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "8472": {
    "state": "ok",
@@ -6017,7 +6053,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8472",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8476": {
    "state": "ok",
@@ -6031,7 +6067,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8476",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8906": {
    "state": "ok",
@@ -6045,7 +6081,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8906",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "8908": {
    "state": "ok",
@@ -6059,7 +6095,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8908",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "8923": {
    "state": "ok",
@@ -6073,7 +6109,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8923",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-04"
   },
   "8927": {
    "state": "ok",
@@ -6101,7 +6137,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8940",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9110": {
    "state": "fetch_error",
@@ -6113,7 +6149,7 @@
    "quarter": null,
    "tier": null,
    "code": "9110",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9902": {
    "state": "ok",
@@ -6127,7 +6163,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9902",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9907": {
    "state": "ok",
@@ -6141,7 +6177,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9907",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9949": {
    "state": "ok",
@@ -6155,19 +6191,21 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "9949",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "9955": {
-   "state": "fetch_error",
-   "reason": "SSLError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-   "firm": null,
-   "auditors": [],
-   "audit_date": null,
-   "audit_type": null,
-   "quarter": null,
-   "tier": null,
+   "state": "ok",
+   "firm": "安永聯合會計師事務所",
+   "auditors": [
+    "林政緯",
+    "羅筱靖"
+   ],
+   "audit_date": "115/11/10",
+   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
+   "quarter": "26Q3",
+   "tier": "note",
    "code": "9955",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-04"
   },
   "9962": {
    "state": "ok",
@@ -6181,7 +6219,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9962",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-04"
   },
   "5906": {
    "state": "ok",
