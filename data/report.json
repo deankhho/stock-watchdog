@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T01:48:33.494210+08:00",
+ "generated_at": "2026-12-11T03:30:41.023682+08:00",
  "nv_fetched_at": "2026-08-22T08:56:37.146605+08:00",
- "official_fetched_at": "2026-12-10T01:48:20.307866+08:00",
- "nv_age_days": 109,
+ "official_fetched_at": "2026-12-11T03:29:07.567199+08:00",
+ "nv_age_days": 110,
  "official_age_days": 0,
  "degraded": {},
- "days_to_report": 111,
+ "days_to_report": 110,
  "next_report_deadline": "2027-03-31",
  "new_reports_count": 0,
  "new_reports_crossings": 0,
@@ -7445,7 +7445,7 @@
     "status": {
      "full_delivery": false,
      "disposal": null,
-     "credit": "可信用交易"
+     "credit": "停止融券"
     },
     "gap": 13.83,
     "fd_threshold": 0.2,
