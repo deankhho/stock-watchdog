@@ -677,11 +677,6 @@
  "count_call": 474,
  "count_history": [
   {
-   "date": "2026-10-20",
-   "count_put": 208,
-   "count_call": 474
-  },
-  {
    "date": "2026-10-22",
    "count_put": 208,
    "count_call": 474
@@ -818,6 +813,11 @@
   },
   {
    "date": "2026-12-15",
+   "count_put": 193,
+   "count_call": 474
+  },
+  {
+   "date": "2026-12-16",
    "count_put": 193,
    "count_call": 474
   },

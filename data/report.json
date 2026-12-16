@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T08:12:05.966586+08:00",
+ "generated_at": "2026-12-16T23:17:05.832402+08:00",
  "nv_fetched_at": "2026-08-22T08:56:37.146605+08:00",
- "official_fetched_at": "2026-12-16T08:11:26.534716+08:00",
- "nv_age_days": 115,
+ "official_fetched_at": "2026-12-16T23:16:53.476583+08:00",
+ "nv_age_days": 116,
  "official_age_days": 0,
  "degraded": {},
  "days_to_report": 105,
@@ -7451,7 +7451,7 @@
     "status": {
      "full_delivery": false,
      "disposal": null,
-     "credit": "停止融券"
+     "credit": "可信用交易"
     },
     "gap": 13.83,
     "fd_threshold": 0.2,
@@ -8529,6 +8529,14 @@
   {
    "code": "8084",
    "name": "巨虹",
+   "market": "上櫃",
+   "flags": [
+    "SuspensionOfTrading"
+   ]
+  },
+  {
+   "code": "020040",
+   "name": "元大上櫃ESG龍頭N",
    "market": "上櫃",
    "flags": [
     "SuspensionOfTrading"
