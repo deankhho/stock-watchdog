@@ -1,16 +1,33 @@
 {
- "generated_at": "2026-12-18T18:29:12.659040+08:00",
+ "generated_at": "2026-12-21T19:42:54.894740+08:00",
  "nv_fetched_at": "2026-08-22T08:56:37.146605+08:00",
- "official_fetched_at": "2026-12-18T18:29:00.604982+08:00",
- "nv_age_days": 118,
+ "official_fetched_at": "2026-12-21T19:42:30.625005+08:00",
+ "nv_age_days": 121,
  "official_age_days": 0,
  "degraded": {},
- "days_to_report": 103,
+ "days_to_report": 100,
  "next_report_deadline": "2027-03-31",
  "new_reports_count": 0,
  "new_reports_crossings": 0,
  "groups": {
   "predict_in": [
+   {
+    "code": "2314",
+    "name": "台揚",
+    "price": 10.85,
+    "net_value": 0.27,
+    "nv_quarter": "26Q2",
+    "market": "",
+    "status": {
+     "full_delivery": false,
+     "disposal": null,
+     "credit": "停資停券"
+    },
+    "gap": -4.73,
+    "fd_threshold": 5.0,
+    "credit_eligibility": null,
+    "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2314"
+   },
    {
     "code": "7827",
     "name": "漢康-KY創",
@@ -159,7 +176,7 @@
     "status": {
      "full_delivery": false,
      "disposal": null,
-     "credit": "停止買賣"
+     "credit": "停資停券"
     },
     "gap": 0.29,
     "fd_threshold": 5.0,
@@ -1035,7 +1052,10 @@
     "market": "上櫃",
     "status": {
      "full_delivery": false,
-     "disposal": null,
+     "disposal": {
+      "reason": "連續3個營業日",
+      "period": "1151221~1151228"
+     },
      "credit": "可信用交易"
     },
     "gap": 5.68,
@@ -3650,23 +3670,6 @@
     "fd_threshold": 5.0,
     "credit_eligibility": null,
     "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8444"
-   },
-   {
-    "code": "2314",
-    "name": "台揚",
-    "price": 10.85,
-    "net_value": 0.27,
-    "nv_quarter": "26Q2",
-    "market": "上市",
-    "status": {
-     "full_delivery": true,
-     "disposal": null,
-     "credit": "停止信用（全額交割）"
-    },
-    "gap": -4.73,
-    "fd_threshold": 5.0,
-    "credit_eligibility": null,
-    "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2314"
    },
    {
     "code": "3664",
@@ -7841,10 +7844,7 @@
     "market": "上櫃",
     "status": {
      "full_delivery": false,
-     "disposal": {
-      "reason": "連續3個營業日及沖銷標準",
-      "period": "1151210~1151218"
-     },
+     "disposal": null,
      "credit": "可信用交易"
     },
     "gap": 9.48,

@@ -1,6 +1,6 @@
 {
  "state": "ok",
- "fetched_at": "2026-12-18",
+ "fetched_at": "2026-12-21",
  "reason": null,
  "put_codes": [
   "0050",
@@ -570,6 +570,7 @@
   "6412",
   "6414",
   "6415",
+  "6416",
   "6426",
   "6438",
   "6442",
@@ -672,13 +673,8 @@
   "9958"
  ],
  "count_put": 192,
- "count_call": 473,
+ "count_call": 474,
  "count_history": [
-  {
-   "date": "2026-10-27",
-   "count_put": 208,
-   "count_call": 473
-  },
   {
    "date": "2026-10-28",
    "count_put": 209,
@@ -823,6 +819,11 @@
    "date": "2026-12-18",
    "count_put": 192,
    "count_call": 473
+  },
+  {
+   "date": "2026-12-21",
+   "count_put": 192,
+   "count_call": 474
   }
  ]
 }

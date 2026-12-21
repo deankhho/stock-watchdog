@@ -1,6 +1,6 @@
 {
  "state": "ok",
- "fetched_at": "2026-12-18",
+ "fetched_at": "2026-12-21",
  "reason": null,
  "rows": {
   "1413": {
@@ -43,7 +43,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1441",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1447": {
    "state": "ok",
@@ -57,7 +57,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1447",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1460": {
    "state": "ok",
@@ -71,7 +71,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1460",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1468": {
    "state": "ok",
@@ -85,7 +85,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1468",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-21"
   },
   "1471": {
    "state": "ok",
@@ -113,7 +113,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1506",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1512": {
    "state": "ok",
@@ -141,7 +141,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1516",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "1538": {
    "state": "ok",
@@ -155,7 +155,7 @@
    "quarter": "26Q3",
    "tier": "danger",
    "code": "1538",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1721": {
    "state": "ok",
@@ -183,7 +183,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1781",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1799": {
    "state": "ok",
@@ -197,7 +197,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1799",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2007": {
    "state": "ok",
@@ -211,7 +211,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2007",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2014": {
    "state": "ok",
@@ -225,7 +225,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2014",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2022": {
    "state": "ok",
@@ -253,7 +253,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2035",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2067": {
    "state": "ok",
@@ -281,7 +281,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2208",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2258": {
    "state": "ok",
@@ -295,7 +295,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2258",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2314": {
    "state": "ok",
@@ -309,7 +309,7 @@
    "quarter": "26Q3",
    "tier": "danger",
    "code": "2314",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2321": {
    "state": "ok",
@@ -323,7 +323,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2321",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2349": {
    "state": "ok",
@@ -337,7 +337,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2349",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2380": {
    "state": "ok",
@@ -393,7 +393,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2431",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2438": {
    "state": "ok",
@@ -407,7 +407,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2438",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2444": {
    "state": "ok",
@@ -421,7 +421,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2444",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2460": {
    "state": "ok",
@@ -435,7 +435,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2460",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2516": {
    "state": "ok",
@@ -449,7 +449,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2516",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2601": {
    "state": "ok",
@@ -463,7 +463,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2601",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2712": {
    "state": "ok",
@@ -477,7 +477,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2712",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2724": {
    "state": "ok",
@@ -491,7 +491,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2724",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2726": {
    "state": "ok",
@@ -505,7 +505,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2726",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2740": {
    "state": "ok",
@@ -519,7 +519,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2740",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2924": {
    "state": "ok",
@@ -533,7 +533,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2924",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3018": {
    "state": "ok",
@@ -575,7 +575,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3058",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3064": {
    "state": "ok",
@@ -589,7 +589,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3064",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3085": {
    "state": "ok",
@@ -603,7 +603,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3085",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3086": {
    "state": "ok",
@@ -617,7 +617,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3086",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3115": {
    "state": "ok",
@@ -645,7 +645,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3122",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3191": {
    "state": "ok",
@@ -673,7 +673,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3228",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "3234": {
    "state": "ok",
@@ -715,7 +715,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3288",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3313": {
    "state": "ok",
@@ -743,7 +743,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3321",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3325": {
    "state": "ok",
@@ -757,7 +757,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3325",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3349": {
    "state": "ok",
@@ -771,7 +771,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3349",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3372": {
    "state": "ok",
@@ -785,7 +785,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3372",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3419": {
    "state": "ok",
@@ -799,7 +799,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3419",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3432": {
    "state": "ok",
@@ -813,7 +813,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3432",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3494": {
    "state": "ok",
@@ -841,7 +841,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3499",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3508": {
    "state": "ok",
@@ -855,7 +855,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3508",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3522": {
    "state": "ok",
@@ -897,7 +897,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3576",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3593": {
    "state": "ok",
@@ -939,7 +939,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3629",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3632": {
    "state": "ok",
@@ -967,7 +967,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3664",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3672": {
    "state": "ok",
@@ -981,7 +981,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3672",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3685": {
    "state": "ok",
@@ -1009,7 +1009,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3686",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3710": {
    "state": "ok",
@@ -1023,7 +1023,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3710",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3713": {
    "state": "ok",
@@ -1037,7 +1037,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3713",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4108": {
    "state": "ok",
@@ -1051,7 +1051,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4108",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "4131": {
    "state": "ok",
@@ -1065,7 +1065,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4131",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4139": {
    "state": "ok",
@@ -1079,7 +1079,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4139",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4154": {
    "state": "ok",
@@ -1093,7 +1093,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4154",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4157": {
    "state": "ok",
@@ -1121,7 +1121,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4168",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4178": {
    "state": "ok",
@@ -1163,7 +1163,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4192",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "4195": {
    "state": "ok",
@@ -1177,7 +1177,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4195",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4198": {
    "state": "ok",
@@ -1191,7 +1191,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4198",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4304": {
    "state": "ok",
@@ -1219,7 +1219,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4402",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4419": {
    "state": "ok",
@@ -1261,7 +1261,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4529",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4534": {
    "state": "ok",
@@ -1275,7 +1275,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4534",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4609": {
    "state": "ok",
@@ -1331,7 +1331,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4934",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4943": {
    "state": "ok",
@@ -1359,7 +1359,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4950",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5205": {
    "state": "ok",
@@ -1373,7 +1373,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5205",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5227": {
    "state": "ok",
@@ -1387,7 +1387,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5227",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5301": {
    "state": "ok",
@@ -1401,7 +1401,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5301",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5302": {
    "state": "ok",
@@ -1415,7 +1415,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5302",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5314": {
    "state": "ok",
@@ -1429,7 +1429,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5314",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5324": {
    "state": "ok",
@@ -1443,7 +1443,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5324",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "5344": {
    "state": "ok",
@@ -1457,7 +1457,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5344",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "5345": {
    "state": "ok",
@@ -1471,7 +1471,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5345",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5348": {
    "state": "ok",
@@ -1485,7 +1485,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5348",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5355": {
    "state": "ok",
@@ -1499,7 +1499,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5355",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5468": {
    "state": "ok",
@@ -1513,7 +1513,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5468",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5475": {
    "state": "ok",
@@ -1527,7 +1527,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5475",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5484": {
    "state": "ok",
@@ -1541,7 +1541,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5484",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5516": {
    "state": "ok",
@@ -1555,7 +1555,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5516",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5543": {
    "state": "ok",
@@ -1569,7 +1569,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5543",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5701": {
    "state": "ok",
@@ -1597,7 +1597,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5703",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "5905": {
    "state": "ok",
@@ -1611,7 +1611,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5905",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6109": {
    "state": "ok",
@@ -1625,7 +1625,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6109",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6129": {
    "state": "ok",
@@ -1653,7 +1653,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6140",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6141": {
    "state": "ok",
@@ -1681,7 +1681,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6142",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6144": {
    "state": "ok",
@@ -1695,7 +1695,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6144",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6152": {
    "state": "ok",
@@ -1709,7 +1709,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6152",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6160": {
    "state": "ok",
@@ -1723,7 +1723,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6160",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6169": {
    "state": "ok",
@@ -1737,7 +1737,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6169",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6210": {
    "state": "ok",
@@ -1765,7 +1765,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6225",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6228": {
    "state": "ok",
@@ -1779,7 +1779,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6228",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6236": {
    "state": "ok",
@@ -1793,7 +1793,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6236",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6241": {
    "state": "ok",
@@ -1835,7 +1835,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6276",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6431": {
    "state": "ok",
@@ -1849,7 +1849,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6431",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6443": {
    "state": "ok",
@@ -1863,7 +1863,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6443",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6461": {
    "state": "ok",
@@ -1877,7 +1877,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6461",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6492": {
    "state": "ok",
@@ -1905,7 +1905,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6535",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6550": {
    "state": "ok",
@@ -1919,7 +1919,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6550",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6573": {
    "state": "ok",
@@ -1947,7 +1947,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6576",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6598": {
    "state": "ok",
@@ -1975,7 +1975,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6645",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6657": {
    "state": "ok",
@@ -1989,7 +1989,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6657",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6733": {
    "state": "ok",
@@ -2003,7 +2003,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6733",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6838": {
    "state": "ok",
@@ -2017,7 +2017,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6838",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "6872": {
    "state": "ok",
@@ -2031,7 +2031,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6872",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6919": {
    "state": "ok",
@@ -2059,7 +2059,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6921",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "7780": {
    "state": "ok",
@@ -2073,7 +2073,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7780",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "7803": {
    "state": "ok",
@@ -2101,7 +2101,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7814",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "7827": {
    "state": "ok",
@@ -2115,7 +2115,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7827",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "7835": {
    "state": "ok",
@@ -2129,7 +2129,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "7835",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8024": {
    "state": "ok",
@@ -2143,7 +2143,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8024",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8038": {
    "state": "ok",
@@ -2157,7 +2157,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8038",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8047": {
    "state": "ok",
@@ -2171,7 +2171,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8047",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8059": {
    "state": "ok",
@@ -2199,7 +2199,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8067",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8080": {
    "state": "ok",
@@ -2213,7 +2213,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8080",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8084": {
    "state": "ok",
@@ -2227,7 +2227,7 @@
    "quarter": "26Q3",
    "tier": "unknown_type",
    "code": "8084",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8085": {
    "state": "ok",
@@ -2241,7 +2241,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8085",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8092": {
    "state": "ok",
@@ -2269,7 +2269,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8093",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8101": {
    "state": "ok",
@@ -2283,7 +2283,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8101",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8121": {
    "state": "ok",
@@ -2297,7 +2297,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8121",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8176": {
    "state": "ok",
@@ -2339,7 +2339,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8277",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8291": {
    "state": "ok",
@@ -2353,7 +2353,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8291",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8409": {
    "state": "ok",
@@ -2367,7 +2367,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8409",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8422": {
    "state": "ok",
@@ -2381,7 +2381,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8422",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8443": {
    "state": "ok",
@@ -2395,7 +2395,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8443",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8444": {
    "state": "ok",
@@ -2423,7 +2423,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8450",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8477": {
    "state": "ok",
@@ -2465,7 +2465,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8933",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8935": {
    "state": "ok",
@@ -2493,7 +2493,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8937",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9912": {
    "state": "ok",
@@ -2507,7 +2507,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9912",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9919": {
    "state": "ok",
@@ -2521,7 +2521,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9919",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9929": {
    "state": "ok",
@@ -2535,7 +2535,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "9929",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "9950": {
    "state": "ok",
@@ -2549,7 +2549,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "9950",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1108": {
    "state": "ok",
@@ -2563,7 +2563,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1108",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1213": {
    "state": "ok",
@@ -2591,7 +2591,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1219",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1220": {
    "state": "ok",
@@ -2605,7 +2605,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1220",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1305": {
    "state": "ok",
@@ -2619,7 +2619,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1305",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1309": {
    "state": "ok",
@@ -2633,7 +2633,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1309",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1310": {
    "state": "ok",
@@ -2647,7 +2647,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1310",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1316": {
    "state": "ok",
@@ -2675,7 +2675,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1324",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1337": {
    "state": "ok",
@@ -2689,7 +2689,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1337",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1417": {
    "state": "ok",
@@ -2717,7 +2717,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1432",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1444": {
    "state": "ok",
@@ -2731,7 +2731,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1444",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1453": {
    "state": "ok",
@@ -2745,7 +2745,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1453",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1454": {
    "state": "ok",
@@ -2759,7 +2759,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1454",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1455": {
    "state": "ok",
@@ -2773,7 +2773,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1455",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1459": {
    "state": "ok",
@@ -2787,7 +2787,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1459",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1463": {
    "state": "ok",
@@ -2801,7 +2801,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1463",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1464": {
    "state": "ok",
@@ -2843,7 +2843,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1467",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1470": {
    "state": "ok",
@@ -2871,7 +2871,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1528",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1529": {
    "state": "ok",
@@ -2885,7 +2885,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1529",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1591": {
    "state": "ok",
@@ -2927,7 +2927,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1616",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1617": {
    "state": "ok",
@@ -2941,7 +2941,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1617",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1710": {
    "state": "ok",
@@ -2955,7 +2955,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1710",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1714": {
    "state": "ok",
@@ -2983,7 +2983,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1732",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1742": {
    "state": "ok",
@@ -3011,7 +3011,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1776",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "1780": {
    "state": "ok",
@@ -3025,7 +3025,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1780",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1789": {
    "state": "ok",
@@ -3039,7 +3039,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1789",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1805": {
    "state": "ok",
@@ -3053,7 +3053,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "1805",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1806": {
    "state": "ok",
@@ -3067,7 +3067,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1806",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "1813": {
    "state": "ok",
@@ -3081,7 +3081,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "1813",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2012": {
    "state": "ok",
@@ -3123,7 +3123,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2025",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2028": {
    "state": "ok",
@@ -3137,7 +3137,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2028",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2032": {
    "state": "ok",
@@ -3165,7 +3165,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2033",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2061": {
    "state": "ok",
@@ -3179,7 +3179,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2061",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2064": {
    "state": "ok",
@@ -3193,7 +3193,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2064",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2073": {
    "state": "ok",
@@ -3207,7 +3207,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2073",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2109": {
    "state": "ok",
@@ -3221,7 +3221,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2109",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2237": {
    "state": "ok",
@@ -3235,7 +3235,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2237",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2241": {
    "state": "ok",
@@ -3263,7 +3263,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2243",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2302": {
    "state": "ok",
@@ -3277,7 +3277,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2302",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2305": {
    "state": "ok",
@@ -3305,7 +3305,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2332",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2340": {
    "state": "ok",
@@ -3319,7 +3319,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2340",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2342": {
    "state": "ok",
@@ -3333,7 +3333,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2342",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2365": {
    "state": "ok",
@@ -3347,7 +3347,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2365",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2369": {
    "state": "ok",
@@ -3361,7 +3361,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2369",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2390": {
    "state": "ok",
@@ -3375,7 +3375,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2390",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2401": {
    "state": "ok",
@@ -3389,7 +3389,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2401",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2405": {
    "state": "ok",
@@ -3417,7 +3417,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2406",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2419": {
    "state": "ok",
@@ -3431,7 +3431,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2419",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2426": {
    "state": "ok",
@@ -3445,7 +3445,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2426",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2434": {
    "state": "ok",
@@ -3459,7 +3459,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2434",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2440": {
    "state": "ok",
@@ -3487,7 +3487,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2465",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2466": {
    "state": "ok",
@@ -3501,7 +3501,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2466",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2482": {
    "state": "ok",
@@ -3515,7 +3515,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2482",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2515": {
    "state": "ok",
@@ -3529,7 +3529,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2515",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2530": {
    "state": "ok",
@@ -3543,7 +3543,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2530",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2538": {
    "state": "ok",
@@ -3557,7 +3557,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2538",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2540": {
    "state": "ok",
@@ -3585,7 +3585,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2547",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2611": {
    "state": "ok",
@@ -3599,7 +3599,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2611",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2614": {
    "state": "ok",
@@ -3613,7 +3613,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2614",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2633": {
    "state": "ok",
@@ -3641,7 +3641,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2646",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2719": {
    "state": "ok",
@@ -3655,7 +3655,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2719",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2734": {
    "state": "ok",
@@ -3669,7 +3669,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2734",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "2836": {
    "state": "fetch_error",
@@ -3681,7 +3681,7 @@
    "quarter": null,
    "tier": null,
    "code": "2836",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2845": {
    "state": "fetch_error",
@@ -3693,7 +3693,7 @@
    "quarter": null,
    "tier": null,
    "code": "2845",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2889": {
    "state": "fetch_error",
@@ -3717,7 +3717,7 @@
    "quarter": null,
    "tier": null,
    "code": "2897",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2901": {
    "state": "ok",
@@ -3731,7 +3731,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2901",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2908": {
    "state": "ok",
@@ -3745,7 +3745,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2908",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2911": {
    "state": "ok",
@@ -3759,7 +3759,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "2911",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2926": {
    "state": "ok",
@@ -3773,7 +3773,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2926",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "2939": {
    "state": "ok",
@@ -3787,7 +3787,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "2939",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3002": {
    "state": "ok",
@@ -3801,7 +3801,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3002",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3011": {
    "state": "ok",
@@ -3829,7 +3829,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3024",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3025": {
    "state": "ok",
@@ -3843,21 +3843,19 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3025",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3041": {
-   "state": "ok",
-   "firm": "安永聯合會計師事務所",
-   "auditors": [
-    "林秀青",
-    "呂倩雯"
-   ],
-   "audit_date": "115/11/13",
-   "audit_type": "保留結論/意見-非重要子公司或採用權益法之投資未經會計師查核或核閱",
-   "quarter": "26Q3",
-   "tier": "note",
+   "state": "fetch_error",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='mopsov.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/ajax_t163sb03 (Caused by NewConnectionError(\"HTTPSConnection(host='mopsov.twse.com.tw', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+   "firm": null,
+   "auditors": [],
+   "audit_date": null,
+   "audit_type": null,
+   "quarter": null,
+   "tier": null,
    "code": "3041",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3047": {
    "state": "ok",
@@ -3871,7 +3869,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3047",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3049": {
    "state": "ok",
@@ -3899,7 +3897,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3055",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "3062": {
    "state": "ok",
@@ -3913,7 +3911,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3062",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3067": {
    "state": "ok",
@@ -3927,7 +3925,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3067",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3071": {
    "state": "ok",
@@ -3941,7 +3939,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3071",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3083": {
    "state": "ok",
@@ -3955,7 +3953,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3083",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3092": {
    "state": "ok",
@@ -3969,7 +3967,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3092",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "3093": {
    "state": "ok",
@@ -3983,7 +3981,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3093",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3094": {
    "state": "ok",
@@ -3997,7 +3995,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3094",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3095": {
    "state": "ok",
@@ -4011,7 +4009,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3095",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3149": {
    "state": "ok",
@@ -4039,7 +4037,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3150",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3176": {
    "state": "ok",
@@ -4053,7 +4051,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3176",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3205": {
    "state": "ok",
@@ -4067,7 +4065,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3205",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3229": {
    "state": "ok",
@@ -4123,7 +4121,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3268",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3272": {
    "state": "ok",
@@ -4137,7 +4135,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3272",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3276": {
    "state": "ok",
@@ -4151,7 +4149,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3276",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3284": {
    "state": "ok",
@@ -4165,7 +4163,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3284",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3285": {
    "state": "ok",
@@ -4179,7 +4177,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3285",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3296": {
    "state": "ok",
@@ -4193,7 +4191,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3296",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3322": {
    "state": "ok",
@@ -4207,7 +4205,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3322",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3339": {
    "state": "ok",
@@ -4235,7 +4233,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3354",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "3360": {
    "state": "ok",
@@ -4249,7 +4247,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3360",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3434": {
    "state": "ok",
@@ -4263,7 +4261,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3434",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3489": {
    "state": "ok",
@@ -4277,7 +4275,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3489",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3520": {
    "state": "ok",
@@ -4291,7 +4289,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3520",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3521": {
    "state": "ok",
@@ -4305,7 +4303,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3521",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3535": {
    "state": "ok",
@@ -4319,7 +4317,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3535",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3541": {
    "state": "ok",
@@ -4333,7 +4331,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3541",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3607": {
    "state": "ok",
@@ -4347,7 +4345,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3607",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3609": {
    "state": "ok",
@@ -4375,7 +4373,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3623",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3630": {
    "state": "ok",
@@ -4389,7 +4387,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3630",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3631": {
    "state": "ok",
@@ -4403,7 +4401,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "3631",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "3646": {
    "state": "ok",
@@ -4417,7 +4415,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3646",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "3666": {
    "state": "ok",
@@ -4431,7 +4429,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "3666",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4102": {
    "state": "ok",
@@ -4445,7 +4443,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4102",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4109": {
    "state": "ok",
@@ -4473,7 +4471,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4127",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4142": {
    "state": "ok",
@@ -4487,7 +4485,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4142",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4147": {
    "state": "ok",
@@ -4501,7 +4499,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4147",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4166": {
    "state": "ok",
@@ -4529,7 +4527,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4167",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4171": {
    "state": "ok",
@@ -4557,7 +4555,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4174",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-21"
   },
   "4183": {
    "state": "ok",
@@ -4571,7 +4569,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4183",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4207": {
    "state": "ok",
@@ -4585,7 +4583,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4207",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4406": {
    "state": "ok",
@@ -4599,7 +4597,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4406",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4413": {
    "state": "ok",
@@ -4613,7 +4611,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4413",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4414": {
    "state": "ok",
@@ -4627,7 +4625,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4414",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4426": {
    "state": "ok",
@@ -4641,7 +4639,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4426",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4513": {
    "state": "ok",
@@ -4655,7 +4653,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4513",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4530": {
    "state": "ok",
@@ -4683,7 +4681,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4538",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4562": {
    "state": "ok",
@@ -4711,7 +4709,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4714",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4716": {
    "state": "ok",
@@ -4725,7 +4723,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4716",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4720": {
    "state": "ok",
@@ -4767,7 +4765,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4903",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4911": {
    "state": "ok",
@@ -4781,7 +4779,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4911",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4923": {
    "state": "ok",
@@ -4795,7 +4793,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4923",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "4924": {
    "state": "ok",
@@ -4809,7 +4807,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4924",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4960": {
    "state": "ok",
@@ -4823,7 +4821,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "4960",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4976": {
    "state": "ok",
@@ -4837,7 +4835,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4976",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4989": {
    "state": "ok",
@@ -4851,7 +4849,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4989",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "4994": {
    "state": "ok",
@@ -4865,7 +4863,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "4994",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5014": {
    "state": "ok",
@@ -4879,7 +4877,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5014",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5202": {
    "state": "ok",
@@ -4935,7 +4933,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5245",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5251": {
    "state": "ok",
@@ -4949,7 +4947,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5251",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5272": {
    "state": "ok",
@@ -4963,7 +4961,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5272",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5276": {
    "state": "ok",
@@ -4991,7 +4989,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5278",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5310": {
    "state": "ok",
@@ -5005,7 +5003,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5310",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5321": {
    "state": "ok",
@@ -5089,7 +5087,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5398",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5450": {
    "state": "ok",
@@ -5103,7 +5101,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5450",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5452": {
    "state": "ok",
@@ -5159,7 +5157,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5490",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5498": {
    "state": "ok",
@@ -5173,7 +5171,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "5498",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5521": {
    "state": "ok",
@@ -5257,7 +5255,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6103",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6113": {
    "state": "ok",
@@ -5271,7 +5269,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6113",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6116": {
    "state": "ok",
@@ -5285,7 +5283,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6116",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6118": {
    "state": "ok",
@@ -5341,7 +5339,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6133",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6134": {
    "state": "ok",
@@ -5355,7 +5353,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6134",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6148": {
    "state": "ok",
@@ -5383,7 +5381,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6153",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6164": {
    "state": "ok",
@@ -5397,7 +5395,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6164",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6167": {
    "state": "ok",
@@ -5425,7 +5423,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6174",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6185": {
    "state": "ok",
@@ -5453,7 +5451,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6222",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6226": {
    "state": "ok",
@@ -5467,7 +5465,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6226",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6244": {
    "state": "ok",
@@ -5481,7 +5479,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6244",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6246": {
    "state": "ok",
@@ -5509,7 +5507,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6259",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6283": {
    "state": "ok",
@@ -5523,7 +5521,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6283",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6418": {
    "state": "ok",
@@ -5565,7 +5563,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6482",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6496": {
    "state": "ok",
@@ -5593,7 +5591,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6499",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6512": {
    "state": "ok",
@@ -5607,7 +5605,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6512",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6530": {
    "state": "ok",
@@ -5635,7 +5633,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6547",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6548": {
    "state": "ok",
@@ -5677,7 +5675,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6578",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6606": {
    "state": "ok",
@@ -5691,7 +5689,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6606",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6616": {
    "state": "ok",
@@ -5719,7 +5717,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6661",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6674": {
    "state": "ok",
@@ -5733,7 +5731,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6674",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6698": {
    "state": "ok",
@@ -5761,7 +5759,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6708",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6767": {
    "state": "ok",
@@ -5775,7 +5773,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6767",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "6794": {
    "state": "ok",
@@ -5789,7 +5787,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6794",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6875": {
    "state": "ok",
@@ -5803,7 +5801,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "6875",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6885": {
    "state": "ok",
@@ -5831,7 +5829,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6901",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6910": {
    "state": "ok",
@@ -5845,7 +5843,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "6910",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "6934": {
    "state": "ok",
@@ -5887,7 +5885,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "7723",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "7777": {
    "state": "ok",
@@ -5901,7 +5899,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "7777",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8034": {
    "state": "ok",
@@ -5915,7 +5913,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8034",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8066": {
    "state": "ok",
@@ -5943,7 +5941,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8068",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8071": {
    "state": "ok",
@@ -5957,7 +5955,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8071",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8076": {
    "state": "ok",
@@ -5971,7 +5969,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8076",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8111": {
    "state": "ok",
@@ -5985,7 +5983,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8111",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8215": {
    "state": "ok",
@@ -6013,7 +6011,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8222",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8421": {
    "state": "ok",
@@ -6027,7 +6025,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8421",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8431": {
    "state": "ok",
@@ -6041,7 +6039,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8431",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8440": {
    "state": "ok",
@@ -6055,7 +6053,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8440",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8472": {
    "state": "ok",
@@ -6069,7 +6067,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8472",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8476": {
    "state": "ok",
@@ -6083,7 +6081,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8476",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8906": {
    "state": "ok",
@@ -6097,7 +6095,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8906",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8908": {
    "state": "ok",
@@ -6111,7 +6109,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8908",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8923": {
    "state": "ok",
@@ -6125,7 +6123,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "8923",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8927": {
    "state": "ok",
@@ -6139,7 +6137,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "8927",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "8940": {
    "state": "ok",
@@ -6165,7 +6163,7 @@
    "quarter": null,
    "tier": null,
    "code": "9110",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9902": {
    "state": "ok",
@@ -6179,7 +6177,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9902",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9907": {
    "state": "ok",
@@ -6193,7 +6191,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9907",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9949": {
    "state": "ok",
@@ -6207,7 +6205,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "9949",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-21"
   },
   "9955": {
    "state": "ok",
@@ -6221,7 +6219,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9955",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "9962": {
    "state": "ok",
@@ -6235,7 +6233,7 @@
    "quarter": "26Q3",
    "tier": "note",
    "code": "9962",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   },
   "5906": {
    "state": "ok",
@@ -6249,7 +6247,7 @@
    "quarter": "26Q3",
    "tier": "clean",
    "code": "5906",
-   "fetched_at": "2026-12-18"
+   "fetched_at": "2026-12-21"
   }
  }
 }
