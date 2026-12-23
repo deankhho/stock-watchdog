@@ -1,11 +1,16 @@
 {
- "generated_at": "2026-12-22T19:17:57.276454+08:00",
+ "generated_at": "2026-12-23T19:22:44.204012+08:00",
  "nv_fetched_at": "2026-08-22T08:56:37.146605+08:00",
- "official_fetched_at": "2026-12-22T19:17:38.302664+08:00",
- "nv_age_days": 122,
+ "official_fetched_at": "2026-12-23T19:22:28.411235+08:00",
+ "nv_age_days": 123,
  "official_age_days": 0,
- "degraded": {},
- "days_to_report": 99,
+ "degraded": {
+  "margin_status": {
+   "source_fetched_at": "2026-12-22T19:17:38.302664+08:00",
+   "reason": "RuntimeError: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_margin_balance 重試 3 次仍失敗：525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_margin_balance"
+  }
+ },
+ "days_to_report": 98,
  "next_report_deadline": "2027-03-31",
  "new_reports_count": 0,
  "new_reports_crossings": 0,
@@ -3969,7 +3974,10 @@
     "market": "上櫃",
     "status": {
      "full_delivery": true,
-     "disposal": null,
+     "disposal": {
+      "reason": "連續3個營業日",
+      "period": "1151224~1151231"
+     },
      "credit": "停止信用（全額交割）"
     },
     "gap": -0.36,
